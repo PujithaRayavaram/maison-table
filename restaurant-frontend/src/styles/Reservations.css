@@ -1,0 +1,74 @@
+.reservation-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-top: 25px;
+}
+
+.reservation-section {
+  padding: 24px;
+  border: 1px solid rgba(180, 150, 100, 0.3);
+  border-radius: 18px;
+}
+
+.reservation-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.reservation-section .dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.reservation-section .dashboard-card {
+  padding: 22px;
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.reservation-section .dashboard-card:hover {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 600px) {
+  .reservation-section {
+    padding: 16px;
+  }
+
+  .reservation-section h2 {
+    font-size: 20px;
+  }
+
+  .reservation-section .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .reservation-section .dashboard-card {
+    padding: 16px;
+  }
+}
+
+/* Reservation History */
+
+.reservation-history-page .dashboard-content {
+  padding-top: 40px;
+}
+
+.reservation-history-page .dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.reservation-history-page .dashboard-card {
+  padding: 24px;
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.reservation-history-page .dashboard-card:hover {
+  transform: translateY(-4px);
+}
