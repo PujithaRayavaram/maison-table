@@ -21,7 +21,7 @@ import com.restaurant.restaurant_reservation.entity.RestaurantTable;
 import com.restaurant.restaurant_reservation.service.ReservationService;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://maison-table-two.vercel.app"})
 @RequestMapping("/api/reservations")
 public class ReservationController {
 

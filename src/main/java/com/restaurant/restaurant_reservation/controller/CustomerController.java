@@ -21,7 +21,7 @@ import com.restaurant.restaurant_reservation.service.CustomerService;
 
 import jakarta.validation.Valid;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://maison-table-two.vercel.app"})
 @RestController
 @RequestMapping("/api/customers")
 public class CustomerController {
