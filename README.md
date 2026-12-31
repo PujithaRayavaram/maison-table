@@ -57,3 +57,7 @@ Developed by Pujitha Rayavaram
 
 - [Live Website](https://maison-table-two.vercel.app/)
 - [GitHub Repository](https://github.com/PujithaRayavaram/maison-table)
+
+## 🖥️ Homepage Preview
+
+![Maison Table Homepage](./Maison%20Table%20Home%20Page.jpg)
